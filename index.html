@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CI/CD Pipeline Demo</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        overflow: hidden;
+        background: linear-gradient(135deg, #ffb6c1, #ffc0cb, #ffd1dc);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Comic Sans MS", cursive;
+    }
+
+    /* Main box */
+    .content {
+        position: relative;
+        z-index: 10;
+        background: rgba(255, 255, 255, 0.85);
+        padding: 45px 70px;
+        border-radius: 25px;
+        text-align: center;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        animation: glow 2s infinite alternate;
+    }
+
+    h1 {
+        font-size: 42px;
+        color: #e91e63;
+        text-shadow: 0 0 8px #ff69b4;
+    }
+
+    p {
+        font-size: 18px;
+        color: #444;
+    }
+
+    /* Glow animation */
+    @keyframes glow {
+        from { box-shadow: 0 0 15px #ff69b4; }
+        to   { box-shadow: 0 0 35px #ff1493; }
+    }
+
+    /* Lotus flowers */
+    .lotus {
+        position: absolute;
+        font-size: 40px;
+        animation: float 10s linear infinite;
+        opacity: 0.9;
+    }
+
+    @keyframes float {
+        0%   { transform: translateY(100vh) rotate(0deg); }
+        100% { transform: translateY(-120vh) rotate(360deg); }
+    }
+
+    /* Glitter effect */
+    .glitter {
+        position: absolute;
+        width: 6px;
+        height: 6px;
+        background: white;
+        border-radius: 50%;
+        opacity: 0.8;
+        animation: sparkle 3s infinite ease-in-out;
+    }
+
+    @keyframes sparkle {
+        0%,100% { transform: scale(0.5); opacity: 0.3; }
+        50% { transform: scale(1.5); opacity: 1; }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Floating Lotuses -->
+<div class="lotus" style="left:5%; animation-delay:0s;">🌸</div>
+<div class="lotus" style="left:15%; animation-delay:2s;">🌺</div>
+<div class="lotus" style="left:30%; animation-delay:4s;">🌸</div>
+<div class="lotus" style="left:45%; animation-delay:1s;">🌺</div>
+<div class="lotus" style="left:60%; animation-delay:3s;">🌸</div>
+<div class="lotus" style="left:75%; animation-delay:5s;">🌺</div>
+<div class="lotus" style="left:90%; animation-delay:6s;">🌸</div>
+
+<!-- Glitter -->
+<div class="glitter" style="top:20%; left:25%;"></div>
+<div class="glitter" style="top:40%; left:60%;"></div>
+<div class="glitter" style="top:70%; left:35%;"></div>
+<div class="glitter" style="top:30%; left:80%;"></div>
+<div class="glitter" style="top:55%; left:10%;"></div>
+
+<!-- Center Content -->
+<div class="content">
+    <h1>vanakam en uyir thozil</h1>
+    <p>🌸 CI/CD Pipeline Project 🌸<br>
+       Automated Deployment with Jenkins</p>
+</div>
+
+</body>
+</html>
